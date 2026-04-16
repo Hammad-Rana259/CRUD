@@ -83,7 +83,7 @@ app.listen(PORT, () =>
   console.log(`server running on http://localhost:${PORT}`)
 );
 
-// step1 init -y
+
 // step2 npm i express
 // step3 npm install mongoose
 // step4 npm i --global nodemon
